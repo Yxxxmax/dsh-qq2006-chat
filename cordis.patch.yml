@@ -1,0 +1,4 @@
+# dsh bundle patch: inserts this plugin into a profile's layer stack.
+- insert:
+    - id: dsh-qq2006-chat
+      name: '@dsh-external/dsh-qq2006-chat'

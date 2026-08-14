@@ -1,0 +1,21 @@
+# 依赖
+node_modules/
+
+# pnpm 本地安装产物（不属于插件源码）
+pnpm-lock.yaml
+pnpm-workspace.yaml
+
+# 系统
+.DS_Store
+Thumbs.db
+
+# 旧整页版截图，对本项目无意义
+preview.png
+
+# npm
+npm-debug.log*
+*.tgz
+
+# 说明：lib/ 与 src/client/*.generated.ts 有意提交，
+# 这样使用者 clone 后可直接 `dsh plugin add .` 使用，无需先构建。
+# （与 dsh-ads 的做法一致：构建产物已提交，不需要额外构建。）
